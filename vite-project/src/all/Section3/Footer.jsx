@@ -11,7 +11,7 @@ const Footer = () => {
                 <img src={dom2} alt="" />
             </div>
 
-            <div>
+            <div className='middle'>
                 <h1>About Us</h1>
                 <h2>Welcome to Arockt, where the future of <br /> architecture intertwines with sustainability to <br /> create trans formative spaces. Founded with <br /> a vision to revolutionize the architectural <br /> landscape, </h2>
                 <h3>Our mission is simple: to design spaces that <br /> inspire, function, and endure. We strive to meet <br /> the needs of today without compromising the <br /> ability of future generations to meet their own <br /> needs.  Our goal is to create buildings that not <br /> only stand the test of time but also contribute <br /> positively to their surroundings.</h3>
@@ -20,7 +20,7 @@ const Footer = () => {
                 <button>Build The Future Today</button>
             </div>
         </header>
-    )
+    ) 
 }
 
 export default Footer

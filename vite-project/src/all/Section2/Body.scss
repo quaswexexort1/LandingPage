@@ -1,0 +1,37 @@
+.header2{
+    display: flex;
+    width: 1512px;
+    height: 700px;
+
+    .header2-left{
+  padding: 160px 60px;
+  display: flex;
+  flex-direction: column;
+
+    }
+
+    .firstblock{
+        h1{
+            color: #333333;
+            font-weight: 700;
+            font-size: 45px;
+            line-height: 100%;
+            letter-spacing: 0%;
+
+        }
+
+        p{
+            color: #777777;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 21px;
+            letter-spacing: 0%;
+        }
+
+        button {
+            height: 50px;
+            width: 280px;
+            color: #998675;
+        }
+    }
+}
